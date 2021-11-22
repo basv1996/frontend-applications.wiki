@@ -22,3 +22,7 @@ Er zijn 3 populaire frameworks:
 * react: Een JavaScript library voor het maken van user interfaces
 * vue: Een progressieve JavaScript framework
 * svelte: cybernetically enhanced web apps
+
+## wat gedaan vandaag
+
+Ik heb react geinstalleerd en mijn eerste componenent gemaakt. deze heb ik weten te renderen in mijn app.js. Dit was een simpele h1 uit een component. 
