@@ -14,6 +14,6 @@
 
 ## Extra Informatie
 * [React](https://github.com/basv1996/frontend-applications/wiki/React)
-* [nummer 2](#)
+* [Frameworks](https://github.com/basv1996/frontend-applications/wiki/Frameworks)
 * [nummer 3](#)
 * [nummer 4](#)
