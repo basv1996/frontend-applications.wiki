@@ -15,5 +15,5 @@
 ## Extra Informatie
 * [React](https://github.com/basv1996/frontend-applications/wiki/React)
 * [Frameworks](https://github.com/basv1996/frontend-applications/wiki/Frameworks)
-* [Rubric](#)
+* [Rubric](https://github.com/basv1996/frontend-applications/wiki/rubric)
 * [Componenten & SASS](https://github.com/basv1996/frontend-applications/wiki/Componenten-&-SASS)
