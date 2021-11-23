@@ -1,0 +1,1 @@
+![Rubric](https://github.com/basv1996/frontend-applications/blob/master/wiki_img/rubric-frontend-applications-20-21.png)
