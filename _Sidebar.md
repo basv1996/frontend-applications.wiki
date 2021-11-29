@@ -17,3 +17,4 @@
 * [Frameworks](https://github.com/basv1996/frontend-applications/wiki/Frameworks)
 * [Rubric](https://github.com/basv1996/frontend-applications/wiki/rubric)
 * [Componenten & SASS](https://github.com/basv1996/frontend-applications/wiki/Componenten-&-SASS)
+* [Linters & Prettier](https://github.com/basv1996/frontend-applications/wiki/Linters-&-Prettier)
