@@ -36,9 +36,13 @@ Dus volgens deze tabel lijkt het erop dat ESLint het meest populair is en beter 
 
 ESLint is een uitstekende keuze om als linter te gebruiken wanneer u coderingsstijlen wilt controleren en de code wilt controleren op bugs en fouten.
 
-
+### Hoe gaat Linter in zijn werk
+![ESlint in action](https://github.com/basv1996/Matching-application/blob/main/public/img/imgWiki/ESLint_inAction.gif)
 
 #### prettier
 Door middel van de extensie prettier kan je je code beter leesbaarder maken.
 Als je je project opsla zal de code "mooi" worden gemaakt. 
 Prettier is vooral handig als je met meerdere mensen aan een project werkt. Door middel van prettier wordt alle code omgeschreven naar 1 code stijl.
+
+### Hoe gaat Prettier in zijn werk
+![Prettier how it works](https://github.com/basv1996/Matching-application/blob/main/public/img/imgWiki/Prettier_in_Action.gif)
