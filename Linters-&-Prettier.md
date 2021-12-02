@@ -41,4 +41,4 @@ ESLint is een uitstekende keuze om als linter te gebruiken wanneer u coderingsst
 #### prettier
 Door middel van de extensie prettier kan je je code beter leesbaarder maken.
 Als je je project opsla zal de code "mooi" worden gemaakt. 
-Prettier is vooral handig als je met meerdere mensen aan een project werkt. Door middel van prettier wordt alle code omgeachreven naar 1 code stijl.
+Prettier is vooral handig als je met meerdere mensen aan een project werkt. Door middel van prettier wordt alle code omgeschreven naar 1 code stijl.
