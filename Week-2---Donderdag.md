@@ -1,0 +1,4 @@
+## Intro
+Vandaag heb ik mijn wiki bijgewerkt en de laatste puntjes op de i in de code neergezet. De wiki is bijgewerkt met alles wat ik heb gedaan en de code is voorzien van extra code comments. [Angelo](https://github.com/angelomichel) heeft nog geholpen met een klein stukje code wat niet meer wou werken. De data in de applicatie wou niet meer renderen. De data werd alleen getoond nadat ik op de filter had gedrukt.  De code had ik sinds gisteren (woensdag 1 Decmber 2021) niet meer aangepast. Desondanks werkte de code niet meer.
+
+Dit hebben we opgelost door de `useEffect` van React te gebruiken. Hiermee werd mijn data op de load gerenderd. 
