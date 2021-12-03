@@ -17,5 +17,5 @@
 * [Frameworks](https://github.com/basv1996/frontend-applications/wiki/Frameworks)
 * [Rubric](https://github.com/basv1996/frontend-applications/wiki/rubric)
 * [Componenten & SASS](https://github.com/basv1996/frontend-applications/wiki/Componenten-&-SASS)
-* [Componenten UseEffect & UseState](https://github.com/basv1996/frontend-applications/wiki/UseEffect-en-UseState)
+* [Componenten UseEffect & UseState](https://github.com/basv1996/frontend-applications/wiki/UseEffect,-UseState-&-UseRef)
 * [Linters & Prettier](https://github.com/basv1996/frontend-applications/wiki/Linters-&-Prettier)
